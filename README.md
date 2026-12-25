@@ -1,102 +1,140 @@
-<a name="readme-top"></a>
-
-<!-- Brand Header: Vellum Editorial Identity + Animated Typing Banner -->
 <div align="center">
-  <br/>
-  <h1>✒️ Vellum Resume Studio</h1>
-  <p><strong>An Architectural, Privacy-First CV &amp; Resume Engineering Studio for Modern Professionals</strong></p>
 
-  <!-- Animated Typing Subtitle -->
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=c9a96e&center=true&vCenter=true&width=900&lines=Precision+Split-Pane+Resume+Authoring+With+Real-Time+DOM+Preview;ATS-Compliant+Semantic+Structure+%26+Calibrated+Editorial+Typography;100%25+Client-Side+Data+Sovereignty+%E2%80%94+Zero+Cloud+Uploads+or+Tracking;Print-Isolated+@media+print+Pipeline+for+Pixel-Accurate+PDF+Export" alt="Vellum Resume Studio Capabilities" />
-  <br/><br/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=1f2a44&height=220&section=header&text=Vellum%20Resume%20Studio&fontColor=ffffff&fontSize=48&animation=fadeIn&fontAlignY=38" alt="Vellum Resume Studio" width="100%">
 
-  <!-- Primary Launch CTA -->
-  <a href="https://ahmiijutt1.github.io/Vellum-Resume-Studio/" target="_blank">
-    <img src="https://img.shields.io/badge/🌐_LAUNCH_LIVE_STUDIO-ahmiijutt1.github.io%2FVellum--Resume--Studio-1e293b?style=for-the-badge&labelColor=c9a96e" alt="Launch Vellum Resume Studio" />
-  </a>
-</div>
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&duration=3000&pause=1200&color=C9A96E&center=true&vCenter=true&width=600&lines=Private.+Offline-capable.+Professional.;17+built-in+templates;Export+to+PDF%2C+Word+or+plain+text" alt="Private and offline-capable, with 17 templates and PDF, Word or text export">
 
-<br/>
+**A private resume and CV builder that runs entirely in your browser.**<br>
+No account, no paywall, no watermark.
 
-<!-- Repository & Deployment Telemetry Badges -->
-<div align="center">
-  <img src="https://img.shields.io/github/deployments/Ahmiijutt1/Vellum-Resume-Studio/github-pages?label=GitHub%20Pages&logo=github&style=for-the-badge&color=1e293b&labelColor=0f172a" alt="GitHub Pages Deployment" />
-  <img src="https://img.shields.io/github/repo-size/Ahmiijutt1/Vellum-Resume-Studio?style=for-the-badge&color=334155&labelColor=0f172a" alt="Repository Size" />
-  <img src="https://img.shields.io/github/languages/top/Ahmiijutt1/Vellum-Resume-Studio?style=for-the-badge&color=c9a96e&labelColor=0f172a" alt="Primary Language" />
-  <img src="https://img.shields.io/github/last-commit/Ahmiijutt1/Vellum-Resume-Studio?style=for-the-badge&color=1e293b&labelColor=0f172a" alt="Last Commit" />
-  <img src="https://img.shields.io/badge/Privacy-100%25%20Local--First-0f172a?style=for-the-badge&labelColor=c9a96e" alt="100% Local-First" />
-</div>
+[![Live app](https://img.shields.io/badge/Live_app-Open_Vellum-c9a96e?style=for-the-badge&labelColor=1f2a44)](https://ahmiijutt1.github.io/Vellum-Resume-Studio/)
 
-<br/>
+![Templates](https://img.shields.io/badge/templates-17-1f2a44)
+![Offline](https://img.shields.io/badge/works-offline-1f2a44)
+![Export](https://img.shields.io/badge/export-PDF_%7C_DOCX_%7C_TXT-1f2a44)
 
-<!-- Section Quick-Jump Navigation -->
-<div align="center">
-  <a href="#-executive-summary">Executive Summary</a> •
-  <a href="#-core-engineering-pillars">Engineering Pillars</a> •
-  <a href="#-functional-modules">Modules</a> •
-  <a href="#-ats--print-engine-specifications">ATS &amp; Print Engine</a> •
-  <a href="#-system-architecture--data-flow">Architecture</a> •
-  <a href="#-design-system--typography">Design System</a> •
-  <a href="#-local-development">Local Setup</a> •
-  <a href="#-roadmap">Roadmap</a>
+[Features](#-features) · [How it works](#-how-it-works) · [Quick start](#-quick-start) · [Privacy](#-privacy-and-your-data) · [ATS](#-ats-compatibility) · [Run locally](#-run-locally)
+
 </div>
 
 ---
 
-## 📖 Executive Summary
+## ✨ Features
 
-**Vellum Resume Studio** is a zero-latency, browser-native document engineering environment purpose-built for authoring, structuring, and exporting executive-grade resumes and CVs. Named after fine archival vellum stationery, the studio strips away the friction of conventional resume builders—eliminating mandatory account registrations, recurring paywalls, watermarked exports, and third-party telemetry.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-Engineered on a **strictly local-first architecture**, Vellum treats your career history, contact credentials, and academic records as sensitive personal data that belong exclusively on your own machine. Every keystroke updates a calibrated live document canvas in real time and persists directly to local browser storage.
+### ✍️ Write
 
----
+- Guided builder or free-form editor
+- Live preview
+- Import from DOCX, text-based PDF, TXT, Markdown or pasted text
+- Custom sections
 
-## 🏛️ Core Engineering Pillars
+</td>
+<td width="50%" valign="top">
 
-| Pillar | Architectural Guarantee | User Impact |
-| :--- | :--- | :--- |
-| **🔒 Absolute Data Sovereignty** | Zero backend APIs, zero external databases, and zero analytics scripts. | Sensitive personal details (phone numbers, addresses, employment history) never leave your device. |
-| **⚡ Sub-Millisecond Reactivity** | Pure vanilla DOM state synchronization without virtual-DOM diffing overhead. | Instantaneous live preview updates as you type or reorder sections. |
-| **📄 ATS-First Document Semantics** | Clean single-column/structured reading order with selectable vector text output. | Ensures automated Applicant Tracking Systems (Workday, Greenhouse, Lever) parse every field accurately. |
-| **🖨️ Print-Isolated PDF Pipeline** | Dedicated `@media print` rulesets calibrated to physical A4 / US Letter dimensions. | Exports crisp, multi-page or single-page PDFs with zero editor chrome, scrollbars, or clipping. |
+### 🎨 Design
 
----
+- 17 built-in templates
+- Customize, export and import templates
+- US Letter or A4
+- Adjustable margins, density and one-page fit
 
-## ⚡ Functional Modules
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-### 1. Structured Section Authoring Engine
-- **Header & Contact Metadata:** Full name, professional title/headline, location, email, phone, LinkedIn, GitHub, and portfolio links with smart delimiter formatting.
-- **Executive Summary:** Concise positioning statement editor with real-time line-wrap feedback to maintain balanced visual density.
-- **Professional Experience:** Dynamic entry manager supporting role titles, organizations, date ranges, locations, and achievement-oriented bullet points.
-- **Academic Credentials & Certifications:** Structured entries for degrees, institutions, CGPA/honors, graduation timelines, and technical certifications.
-- **Technical Skills & Projects:** Categorized skill matrices and project showcases linking live deployments or repositories.
+### 🔍 Improve
 
-### 2. Live Split-Pane Document Canvas
-- **Side-by-Side Workspace:** Decouples structured data entry (left pane) from visual document rendering (right pane).
-- **Calibrated Paper Scaling:** Simulates exact physical page proportions, margins, and typographic line heights during editing so there are zero surprises upon export.
+- Resume health checks
+- Job description keyword matching
+- LinkedIn workspace
+- [Optional AI assistant](#ai-assistant-optional)
 
-### 3. Persistent Session Management
-- **Automatic Local Hydration:** Every state mutation is serialized immediately to browser storage (`localStorage`), safeguarding drafts across accidental tab closures or browser restarts.
-- **One-Click Reset / Clear:** Clean state sanitization controls when starting a fresh resume from scratch.
+</td>
+<td width="50%" valign="top">
 
----
+### 🗂️ Organize
 
-## 🖨️ ATS & Print Engine Specifications
+- Multiple resumes and saved versions
+- Master profile
+- Job application tracker
+- Backups and automatic snapshots
 
-Many web-based resume generators export flattened canvas images (`<canvas>` to PNG/PDF), which render text completely unreadable to automated recruiting software. **Vellum Resume Studio** avoids this pitfall by engineering native vector HTML/CSS print layouts:
+</td>
+</tr>
+</table>
 
-- **100% Selectable Vector Text:** Generated PDFs preserve true text nodes, selectable links, and searchable keywords.
-- **Print Media Isolation (`@media print`):** Automatically hides navigation bars, input panels, buttons, and background shadows during print execution.
-- **Page-Break Hygiene:** Applies `break-inside: avoid` rules on individual experience blocks and section headers to prevent orphaned headings across page boundaries.
+**Export** to PDF through your browser’s print dialog, to Word (`.docx`) or to plain text.
 
----
+## 🧭 How it works
 
-## 🏗️ System Architecture & Data Flow
+```mermaid
+flowchart LR
+    A([Write or import]) --> B([Choose a template]) --> C([Check and refine]) --> D([Export])
+```
 
-Vellum Resume Studio follows a self-contained **Client-Side Reactive State Architecture** with zero external runtime dependencies:
+## 🚀 Quick start
 
-```text
-Vellum-Resume-Studio/
-├── index.html          # Split-pane studio shell, form controls & semantic resume canvas
-├── README.md           # Technical documentation & architectural overview
-└── assets/             # Editorial stylesheets, @media print rules & state persistence logic
+1. Open the [live app](https://ahmiijutt1.github.io/Vellum-Resume-Studio/).
+2. Build a new CV, import an existing one, or try the sample.
+3. Choose a template and paper size.
+4. Select **Print / save PDF**.
+5. Export a backup.
+
+## 🔒 Privacy and your data
+
+Vellum has no accounts or server of its own. Your data is saved in your browser, using `localStorage` and IndexedDB.
+
+> **Important:** Clearing your browser's site data erases your resumes. Export backups regularly.
+
+### AI assistant (optional)
+
+The AI assistant can rewrite summaries and bullet points, tailor content to a job description, draft cover letters and review your resume.
+
+It requires your own Anthropic API key, an internet connection and your consent. When you use it, your request, which can include your resume text, is sent directly from your browser to Anthropic. The key is kept for the current tab session unless you choose to remember it on your device.
+
+Everything else works without it.
+
+## 🎯 ATS compatibility
+
+For applicant tracking systems, use **ATS Plain** or another single-column template and turn the photo off. PDFs contain real text rather than a picture of the page.
+
+No template can guarantee that a particular ATS will read it correctly. If an employer asks for a Word file, use the `.docx` export.
+
+## 💻 Run locally
+
+There is no build step and nothing to install. You need Git and any static file server; this example uses Python.
+
+```bash
+git clone https://github.com/Ahmiijutt1/Vellum-Resume-Studio.git
+cd Vellum-Resume-Studio
+python -m http.server 8080
+```
+
+Then open <http://localhost:8080>.
+
+## 📁 Project structure
+
+| File | Purpose |
+| --- | --- |
+| `index.html` | The whole application: markup, styles and logic |
+| `sw.js` | Service worker for offline use |
+| `manifest.json` | Settings for installing Vellum as an app |
+| `icon-192.png`, `icon-512.png` | App icons |
+
+## 🤝 Contributing
+
+1. Fork the repository.
+2. Create a branch: `git checkout -b feat/your-feature`
+3. Commit your changes.
+4. Push the branch and open a pull request, with screenshots for visual changes.
+
+## 👤 Author
+
+**Ahmad Abbas** ([@Ahmiijutt1](https://github.com/Ahmiijutt1))
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=1f2a44&height=120&section=footer" alt="" width="100%">
