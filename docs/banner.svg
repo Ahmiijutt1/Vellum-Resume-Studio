@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" font-family="system-ui,Segoe UI,sans-serif">
+<style>.a{animation:up .8s both}.l{transform-box:fill-box;transform-origin:left;animation:line .6s both}.p{animation:float 5s ease-in-out infinite}
+@keyframes up{from{opacity:0;transform:translateY(18px)}}@keyframes line{from{transform:scaleX(0)}}@keyframes float{50%{transform:translateY(-10px)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect width="1200" height="340" rx="24" fill="#0F5C63"/>
+<g class="a" transform="translate(50 82)"><g transform="scale(.36) translate(-118 -40)"><path fill="#fff" d="M118 140h78l60 160v92h-38z"/><path fill="#F2A93B" d="M256 300l60-160h48l30 32-100 220h-38z"/><path fill="#FFE2AE" d="M364 140v32h30z"/></g></g>
+<g class="a" style="animation-delay:.2s"><text x="180" y="165" font-size="84" font-weight="700" fill="#fff">Vellum</text><text x="184" y="215" font-size="28" fill="#cfe9e6">Your resume, built with you. Private and offline.</text></g>
+<g class="p"><rect x="900" y="40" width="220" height="264" rx="10" fill="#fff"/><rect x="930" y="72" width="110" height="18" rx="5" fill="#F2A93B"/><rect class="l" style="animation-delay:0.6s" x="930" y="112" width="150" height="10" rx="5" fill="#cfd8df"/><rect class="l" style="animation-delay:0.78s" x="930" y="142" width="120" height="10" rx="5" fill="#cfd8df"/><rect class="l" style="animation-delay:0.96s" x="930" y="172" width="160" height="10" rx="5" fill="#cfd8df"/><rect class="l" style="animation-delay:1.1400000000000001s" x="930" y="202" width="135" height="10" rx="5" fill="#cfd8df"/><rect class="l" style="animation-delay:1.3199999999999998s" x="930" y="232" width="100" height="10" rx="5" fill="#cfd8df"/></g></svg>
